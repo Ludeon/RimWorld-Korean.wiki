@@ -1,0 +1,16 @@
+|영문명|한글명|비고|
+|--+--+--|
+|Blaster|작렬총||
+|Charge|충전식|접두어|
+|Charge lance|초전자창|초전자창 발사기|
+|Doomsday|최후의 날|"최후의 날" 로켓 발사기|
+|Gladius|보병검||
+|Heavy SMG|중기관단총||
+|Inferno cannon|지옥불 대포||
+|Long bow|장궁||
+|PDW|개인 방어 화기||
+|Pistol|권총||
+|Rifle|소총||
+|Shiv|단도||
+|Short bow|단궁||
+|Survival|생존|생존소총||
