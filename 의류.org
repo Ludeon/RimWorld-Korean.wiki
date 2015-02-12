@@ -1,0 +1,6 @@
+|영문명|한글명|비고|
+|--+--+--|
+|Button-down shirt|셔츠|천 단추 달린 셔츠 → 천 셔츠|
+|Duster|바람막이||
+|Power armor|강화갑옷||
+|Personal shield|개인 보호막||
