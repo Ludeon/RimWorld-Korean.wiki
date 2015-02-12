@@ -13,4 +13,4 @@
 |Rifle|소총||
 |Shiv|단도||
 |Short bow|단궁||
-|Survival|생존|생존소총||
+|Survival|생존|생존소총|
