@@ -1,0 +1,17 @@
+|영문명|한글명|비고|
+|---+---+---|
+|Battery|축전지||
+|Blueprint|청사진||
+|Brewery|양조장||
+|Butcher|도축대|Butcher: 도축|
+|Carpet|양탄자||
+|Comms console|통신 제어반||
+|Cook stove|조리용 스토브	||
+|Cryptosleep casket|동면장치||
+|Equipment rack|장비 받침대||
+|Hopper|깔대기||
+|Nutrient paste dispenser|영양반죽 배급기|Nutrient paste: 영양반죽|
+|Orbital trade beacon|궤도 송신기	||
+|Sculpture|조각상||
+|Standing lamp|스탠드 조명||
+|Improvised turret|즉석 포탑||
