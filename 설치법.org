@@ -4,7 +4,7 @@
 이 부분은 Alpha 9 이후 한글판일 경우 모두 해당됩니다.  
 
 우선 다음 경로로 이동해주세요.  
-+ /(림월드 설치폴더)\\Mods\\Core\\Languages\\Korean
++ /(림월드 설치폴더)\\Mods\\Core\\Languages\\Korean/
 
 1. 내부의 Strings폴더를 복사해주세요.
 2. /Mods\\Core/ 내부의 Strings폴더 이름을 아무렇게 변경하신 후, 1번의 폴더를 붙여 넣어주세요.
