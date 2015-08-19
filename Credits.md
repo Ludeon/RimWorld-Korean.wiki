@@ -7,9 +7,3 @@
 * Alpha 7 : 토끼티모(ToTee), DDCCDD
 * Alpha 8 : 인서대, Latta
 * Alpha 9 - 12 : Latta
-
-For contacting translators please refer to one of these following links:
-
-[Indi Survivor Station](http://cafe.naver.com/indiss)
-
-[Latta](http://latta.tistory.com/guestbook)
