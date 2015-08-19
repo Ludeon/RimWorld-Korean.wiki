@@ -1,4 +1,4 @@
-####Translators
+###Translators
 
 * Alpha 3 : Enoz, 고로쿠마, PlayGirl, DaDen, Walker
 * Alpha 4 : Walker, DDCCDD, Walker
@@ -8,4 +8,8 @@
 * Alpha 8 : 인서대, Latta
 * Alpha 9 - 12 : Latta
 
+####For contact translators please refer to one of these following links:
+
 [Indi Survivor Station](http://cafe.naver.com/indiss)
+
+[Latta](http://latta.tistory.com/guestbook)
