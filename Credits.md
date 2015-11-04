@@ -6,4 +6,4 @@
 * Alpha 6 : DDCCDD, 토끼티모(ToTee), 인서대, 쿨쿨냠냠
 * Alpha 7 : 토끼티모(ToTee), DDCCDD
 * Alpha 8 : 인서대, Latta
-* Alpha 9 - 12 : Latta
+* Alpha 9 - 12 : Latta, Donglnap
