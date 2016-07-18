@@ -8,4 +8,4 @@
 * Alpha 8 : 인서대, Latta
 * Alpha 9 ~ 11 : Latta
 * Alpha 12 : Latta, Donglnap
-* Alpha 13 : Latta
+* Alpha 13 ~ 14 : Latta
