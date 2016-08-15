@@ -1,11 +1,5 @@
 ###Translators
 
-* Alpha 3 : Enoz, 고로쿠마, PlayGirl, DaDen, Walker
-* Alpha 4 : Walker, DDCCDD, Walker
-* Alpha 5 : 듀플러, GLONAX
-* Alpha 6 : DDCCDD, 토끼티모(ToTee), 인서대, 쿨쿨냠냠
-* Alpha 7 : 토끼티모(ToTee), DDCCDD
-* Alpha 8 : 인서대, Latta
-* Alpha 9 ~ 11 : Latta
-* Alpha 12 : Latta, Donglnap
+* ~ Alpha 12 : DaDen, DDCCDD, Enoz, GLONAX, Walker, 고로쿠마, 듀플로, 인서대, 쿨쿨냠냠, 토끼티모
 * Alpha 13 ~ 14 : Latta
+* Alpha 15 : [Team WALDO](http://steamcommunity.com/groups/RimWaldo)
