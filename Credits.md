@@ -2,6 +2,6 @@
 
 * Alpha 16 : AlcoholV, AlphaLeaf, Jinuk You, kisu320, rodpold
 * Alpha 17 : kms8610
-* Alpha 18, Active : AlphaLeaf
+* 1.0 : 밀수업자, NEPH
 
-Maintainer: Latta
+Maintainer: 밀수업자
